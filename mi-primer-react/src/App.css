@@ -1,0 +1,70 @@
+.desarrollador-followCard {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    font-size: .8rem;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-radius: 12px;
+    transition: background-color 0.2s ease;
+     
+}
+
+.desarrollador-followCard-header {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.desarrollador-followCard-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.desarrollador-followCard-infoUserName {
+    opacity: .6;
+}
+
+.desarrollador-followCard-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 1000px;
+}
+
+.desarrollador-followCard-button {
+    cursor: pointer;
+    margin-left: 16px;
+    border: 0;
+    border-radius: 999px;
+    padding: 6px 16px;
+    font-weight: bold;
+    border: 1px solid #000;
+    transition: .3s ease background-color;
+}
+
+.desarrollador-followCard-button.is-following {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #666;
+    width: 140px;
+}
+
+.desarrollador-followCard-button:hover {
+    background-color: #2a2a2a;
+    
+}
+
+.desarrollador-followCard-button.is-following:hover {
+    background-color: rgba(255, 0, 0, 0.1); 
+    color: #ff4d4d; 
+    border-color: #ff4d4d;
+}
+
+.titulo {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+    padding-left: 16px;
+}
+

@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #121212 0%, #2c3e50 100%);
+    background-attachment: fixed;
+    font-family: system-ui;
+    display: grid;
+    place-content: center;
+    min-height: 100vh;
+}
+
+.App {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
